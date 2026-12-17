@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Add keyframes for the idle animation */
+@keyframes idleAnimation {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  .body {
+    margin: 0;
+    line-height: normal;
+    visibility: hidden;
+    transition: visibility 1s ease-in-out, opacity 0.5s ease-in-out;
+    opacity: 0;
+  }
+  
+  .background-parent {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    height: calc(100vh - 30px);
+    overflow: hidden;
+    text-align: center;
+    font-size: 12px;
+    color: var(--color-darkgray);
+    font-family: 'Montserrat', sans-serif;
+    animation: idleAnimation 3s ease-in-out infinite alternate; /* Apply the idle animation */
+  }
+
+.background {
+    position: relative;
+    border-radius: 15px;
+    background: var(--background);
+    width: 90%;
+    max-width: 500px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-icon {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-top: -5%;
+    margin-bottom: -4%;
+    scale: var(--logo-scale);
+}
+
+.servername {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--color-white);
+    margin-bottom: 0%;
+}
+
+.secondheading {
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: -1%;
+}
+
+.icon {
+    width: 62.5px;
+    height: 65px;
+    margin-bottom: -1%;
+    fill: var(--color-primary);
+    scale: 50%;
+    filter: drop-shadow(0px 0px 20px var(--color-primary));
+}
+
+.down-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1%;
+}
+
+.bitte-aktiviere-den {
+    margin: 0;
+}
+
+.heading {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--color-white);
+    margin-bottom: 2%;
+}
